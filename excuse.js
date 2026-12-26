@@ -9,6 +9,6 @@ function getExcuse(index) {
 }
 
 function generateExcuse() {
-    const index = Math.floor(math.random() * excuses.length);
-    document.getElementByID("excuse").innerText = getExcuse(index);
+    const index = Math.floor(Math.random() * excuses.length);
+    document.getElementById("excuse").innerText = getExcuse(index);
 }
